@@ -58,7 +58,7 @@ for r in rows:
         if op == "sub": conf[(x, y)] += 1
         if op == "del": dels[x] += 1
         if op == "ins": inss[y] += 1
-        if x in DIA and op != "eq":
+        if x is not None and x in DIA and op != "eq":
             dia_out.setdefault(x, Counter())[show(y)] += 1
     n_words = max(1, wn)
     b = "1-4" if wn <= 4 else "5-8" if wn <= 8 else "9-12" if wn <= 12 else "13+"
