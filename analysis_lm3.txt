@@ -1,0 +1,164 @@
+file: outputs/dev_lm_best.csv   utterances: 1000   empty hypotheses: 0
+
+WER 0.1889   (S 1229, D 100, I 108, N 7606)
+CER 0.0527   (S 1721, D 378, I 202, N 43674)
+
+Most frequent character substitutions (ref -> hyp):
+  n -> m   166
+  m -> n   138
+  e -> i   104
+  u -> o   102
+  s -> z   101
+  o -> u   97
+  i -> e   93
+  z -> s   68
+  b -> p   56
+  p -> b   51
+  k -> g   50
+  g -> k   44
+  v -> f   34
+  f -> v   31
+  e -> a   29
+  a -> e   24
+  o -> a   19
+  l -> r   12
+  u -> a   12
+  a -> i   12
+Most frequent deleted chars : ␣ 89, a 32, j 24, m 21, u 21, e 21, l 21, i 18
+Most frequent inserted chars: ␣ 97, l 10, a 10, n 10, m 9, e 8, j 6, d 6
+
+Diacritic letters (in reference / correct / most common wrong output):
+  ĉ     229    96.5%   ĝ 2, ∅ 2, t 1
+  ĝ     329    96.4%   ĉ 4, j 3, ŝ 1
+  ĥ       2     0.0%   h 2
+  ĵ      46    95.7%   j 1, d 1
+  ŝ     142    97.2%   ␣ 1, ĉ 1, ĝ 1
+  ŭ     189    98.4%   u 1, l 1, ∅ 1
+
+WER by reference length (words):
+  1-4   0.227   (608 ref words)
+  5-8   0.205   (2817 ref words)
+  9-12  0.175   (3167 ref words)
+  13+   0.167   (1014 ref words)
+
+Worst 40 utterances (utterance WER):
+  geo/clips/dev_862.wav   WER 1.50
+    REF: kiel megrideple
+    HYP: teel me grideple
+  geo/clips/dev_685.wav   WER 1.33
+    REF: motre ber brunezoj
+    HYP: mo tre pel brunezo
+  geo/clips/dev_315.wav   WER 1.00
+    REF: tredek ropluj numati
+    HYP: tre de gropluj numati
+  geo/clips/dev_479.wav   WER 1.00
+    REF: je atonuj
+    HYP: jia tonuj
+  geo/clips/dev_614.wav   WER 1.00
+    REF: kravu imtiralie
+    HYP: kravu em tralee
+  geo/clips/dev_691.wav   WER 1.00
+    REF: nalagurdena baru
+    HYP: nala gurdena baru
+  geo/clips/dev_24.wav   WER 0.91
+    REF: vine eŭlalio runbiz la ricebrugam egzceteĝum diranti ber foĉu ion nalrabida
+    HYP: vene ulalju humtez la izebrugam egzeteĝum diranta berfoĉu jomu hapeda
+  geo/clips/dev_437.wav   WER 0.86
+    REF: alie eztuz nalavaple ogobi gfarberzomam tablun umoobe
+    HYP: alie estos nalvale ogobe gfar pirzomam taplum umoobe
+  geo/clips/dev_634.wav   WER 0.83
+    REF: edsu edzemum laŭdaz edsemu edzon ablaŭdaz
+    HYP: eco edsemum laŭdaz edsemu e zoma blaŭdaz
+  geo/clips/dev_47.wav   WER 0.80
+    REF: dolarulamdo zuberrikaz eŭrulamdom ĉo me
+    HYP: do la rulamdo zuberikaz eŭrulamdom ĉo me
+  geo/clips/dev_307.wav   WER 0.80
+    REF: grizgu nanota zid zaĝu lilibota
+    HYP: grizgu nalnolta zimzaĝu de libuta
+  geo/clips/dev_604.wav   WER 0.80
+    REF: diom laŭdu gaj diaplum ablaŭdu
+    HYP: iom laŭdo gaj piaplumablaŭdo
+  geo/clips/dev_632.wav   WER 0.80
+    REF: li timaz la masum zubrim
+    HYP: li demaz amasum zupri
+  geo/clips/dev_386.wav   WER 0.75
+    REF: kie zglaf rikadom havaz tee naztru baldaŭ zglafaz
+    HYP: teez glarikaĵom havaz team maztru baldaŭ zglafas
+  geo/clips/dev_805.wav   WER 0.75
+    REF: por buto arkila buto vera eztaz majbaru damĝera
+    HYP: por butoarkila butovera eztaz najbaru damĝeri
+  geo/clips/dev_3.wav   WER 0.75
+    REF: vernando zem eztez bervidimta
+    HYP: vernando ze me eztez beriimta
+  geo/clips/dev_290.wav   WER 0.75
+    REF: la lukmunu segmivas zamgtajagupofelaĝ
+    HYP: la lukmunu segmivas samgta jagupo felaĝ
+  geo/clips/dev_303.wav   WER 0.75
+    REF: ĉo fe nim akombamaz
+    HYP: ĉo fe ni me konbamaz
+  geo/clips/dev_321.wav   WER 0.75
+    REF: humu vidaz filiĉu decedaz
+    HYP: onafidaz filiĉi decedaz
+  geo/clips/dev_746.wav   WER 0.75
+    REF: fe azbektaz nurti laca
+    HYP: li azbektaz nurtilaca
+  geo/clips/dev_367.wav   WER 0.71
+    REF: zid fe zola eztaz gabapla teom fare
+    HYP: zid fe zomajzaz gafaplm teonvum
+  geo/clips/dev_466.wav   WER 0.71
+    REF: teuvuje la dupo me eztez plo epla
+    HYP: teu vuje la doko me eztez bloepla
+  geo/clips/dev_741.wav   WER 0.71
+    REF: eĉ em baresu hirpo me fareĝas cirbu
+    HYP: eĉ enbaresu hirbu me vareĝuz cirpo
+  geo/clips/dev_893.wav   WER 0.71
+    REF: dua eldomu esberible paldaŭa cirti blibervegteĝuz ĉerelati
+    HYP: dua eldomu esberible baldaŭa cirti pli bervegteĝuz ŝi relati
+  geo/clips/dev_326.wav   WER 0.70
+    REF: si ni zceuz kie ni valuz ni teem netuz tabiŝum
+    HYP: si me zceoz ge ni palum mi teem netoz gateĉom
+  geo/clips/dev_204.wav   WER 0.67
+    REF: si tea egzgoo rigunemceĝoz ĝi pofuz ogaseki beriikajm agcedemtojm
+    HYP: si tea egzgu ri komemceĝuz ĝi pofuz ogasegi berekajm agcidemtojm
+  geo/clips/dev_344.wav   WER 0.67
+    REF: pli pona bamu zin putiru ol gogu zin lipiru
+    HYP: pli pomabamaz em putiru ol goguz em lifiru
+  geo/clips/dev_941.wav   WER 0.67
+    REF: ni prisintaz al fe senjurun betru fradeko miam viamĉum
+    HYP: ni prizincaz el fe zemjurum tetruvradegu miam haamĉum
+  geo/clips/dev_253.wav   WER 0.67
+    REF: por paŭlu zpirto por betru afirto
+    HYP: por paŭluzbirto por betruaverto
+  geo/clips/dev_445.wav   WER 0.67
+    REF: pozt taknamĝu nim eggabtez bervurta gabdoluru
+    HYP: pozt taknamĝu ni etgabtez ber vurta gabdoluru
+  geo/clips/dev_909.wav   WER 0.67
+    REF: fe recifoz alnenaŭ ĝian blemam valurun
+    HYP: fe recifoz al ni maŭ ĝian blemam falurum
+  geo/clips/dev_373.wav   WER 0.67
+    REF: narea mazguz felimum
+    HYP: narea mazgoz vilimum
+  geo/clips/dev_442.wav   WER 0.67
+    REF: tamen fe rabidiĝo
+    HYP: tamen vira vidiĉu
+  geo/clips/dev_473.wav   WER 0.67
+    REF: eple tru vroe
+    HYP: eblaz tru vloe
+  geo/clips/dev_513.wav   WER 0.67
+    REF: ezberu postulas overum
+    HYP: ezberu poztula sovera
+  geo/clips/dev_833.wav   WER 0.67
+    REF: zediĝo zenjurenu zediĝo
+    HYP: zereĉo zenjurenu zereĉu
+  geo/clips/dev_287.wav   WER 0.64
+    REF: la firico nim devigaz dire ge li me vares blemam gumvezom
+    HYP: la firico nimdifekez ire ili me vares zem emgumbetom
+  geo/clips/dev_165.wav   WER 0.62
+    REF: alivlanke iuj krandaj runamiztoj bruvaz domi plezurum eztitegam
+    HYP: alivlange iuj gramda runamiztoj brufas domi plezurum ezte tegam
+  geo/clips/dev_881.wav   WER 0.62
+    REF: la zudajm tiretoreojn recifez iramu la murdajm rozeo
+    HYP: la zudam tiretoreon reciz iramu la murda em rozeo
+  geo/clips/dev_988.wav   WER 0.62
+    REF: ĉo fe havaz gurgterelum por nalŝtobi la potilum
+    HYP: ĝoi havaz gug tirelum por narŝtobi la potilum

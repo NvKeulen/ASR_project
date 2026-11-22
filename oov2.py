@@ -1,7 +1,7 @@
 import csv, jiwer
 from asr_common import normalize, read_split
 vocab = set(w for r in read_split("train") for w in normalize(r["transcript"]).split())
-rows = list(csv.DictReader(open("checkpoints/run1/dev_epoch27.csv", encoding="utf-8")))
+rows = list(csv.DictReader(open(__import__("sys").argv[1], encoding="utf-8")))
 out = jiwer.process_words([r["reference"] for r in rows], [r["hypothesis"] for r in rows])
 st = {"in train vocab": [0, 0], "not in train vocab": [0, 0]}
 for words, chunks in zip(out.references, out.alignments):

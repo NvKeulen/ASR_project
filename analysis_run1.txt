@@ -1,0 +1,44 @@
+file: checkpoints/run1/dev_epoch27.csv   utterances: 1000   empty hypotheses: 0
+
+WER 0.2582   (S 1694, D 177, I 93, N 7606)
+CER 0.0663   (S 2201, D 470, I 224, N 43674)
+
+Most frequent character substitutions (ref -> hyp):
+  n -> m   180
+  m -> n   179
+  e -> i   154
+  i -> e   144
+  u -> o   125
+  s -> z   122
+  o -> u   115
+  p -> b   78
+  k -> g   76
+  z -> s   76
+  g -> k   65
+  b -> p   56
+  f -> v   43
+  v -> f   42
+  e -> a   38
+  a -> e   29
+  u -> a   27
+  o -> a   23
+  i -> a   19
+  l -> r   16
+Most frequent deleted chars : ␣ 163, a 29, j 28, m 27, i 26, n 21, u 20, e 20
+Most frequent inserted chars: ␣ 96, m 16, l 14, i 12, a 12, e 10, o 8, j 7
+
+Diacritic letters (in reference / correct / most common wrong output):
+  ĉ     229    93.9%   t 4, ĝ 2, c 2
+  ĝ     329    97.0%   ĉ 4, j 3, k 1
+  ĥ       2     0.0%   h 2
+  ĵ      46    93.5%   r 1, ĝ 1, j 1
+  ŝ     142    97.2%   s 1, ĉ 1, ĝ 1
+  ŭ     189    96.3%   o 3, l 2, ∅ 2
+
+WER by reference length (words):
+  1-4   0.317   (608 ref words)
+  5-8   0.272   (2817 ref words)
+  9-12  0.242   (3167 ref words)
+  13+   0.236   (1014 ref words)
+
+Worst 0 utterances (utterance WER):
